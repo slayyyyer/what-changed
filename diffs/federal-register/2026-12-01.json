@@ -1,0 +1,451 @@
+{
+  "added": [],
+  "changed": [
+    {
+      "changes": [
+        {
+          "from": null,
+          "name": "commentsCloseOn",
+          "to": "2027-01-14"
+        }
+      ],
+      "fields": {
+        "action": "Notice of proposed rulemaking (NPRM).",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-14",
+        "documentNumber": "2026-24268",
+        "pages": "4",
+        "publicationDate": "2026-11-30",
+        "title": "Airworthiness Directives; GROB Aircraft AG Gliders",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24268/airworthiness-directives-grob-aircraft-ag-gliders"
+      },
+      "key": "fr-2026-24268"
+    }
+  ],
+  "date": "2026-12-01",
+  "expired": [
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22729"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22730"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22731"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22733"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22736"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22738"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22740"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22743"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22744"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22745"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22746"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22749"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22750"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22751"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22752"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22753"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22754"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22755"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22756"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22757"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22758"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22759"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22760"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22761"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22762"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22763"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22764"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22765"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22766"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22767"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22768"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22769"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22770"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22771"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22772"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22773"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22774"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22775"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22776"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22777"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22778"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22779"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22780"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22781"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22782"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22783"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22784"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22785"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22786"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22788"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22790"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22791"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22792"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22793"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22794"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22795"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22796"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22797"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22798"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22799"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22800"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22801"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22802"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22803"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22804"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22805"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22806"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22807"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22808"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22809"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22810"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22811"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22813"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22814"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22815"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22816"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22817"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22818"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22819"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22820"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22821"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22823"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22824"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22825"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22826"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22827"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22828"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22829"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22830"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22831"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22832"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22833"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22834"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22835"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22836"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-2026-22837"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-C1-2026-19414"
+    },
+    {
+      "eventDate": "2026-11-09",
+      "key": "fr-C1-2026-21857"
+    }
+  ],
+  "from": {
+    "recordCount": 1537,
+    "sha256": "fa44790e794bb5e8697d89ee17ba56f8d0559922a714d807c4352f48bf822b7e",
+    "takenAt": "2026-11-29T21:20:28Z"
+  },
+  "ignoredFields": [
+    "url"
+  ],
+  "removed": [],
+  "source": "federal-register",
+  "stats": {
+    "added": 0,
+    "changed": 1,
+    "expired": 98,
+    "fieldChanges": 1,
+    "recordsAfter": 1439,
+    "recordsBefore": 1537,
+    "removed": 0,
+    "unchanged": 1438
+  },
+  "to": {
+    "recordCount": 1439,
+    "sha256": "7cee68304f153833a8b10dddd1e1b4db94a331bf36ed58038afff859576b4a41",
+    "takenAt": "2026-12-01T03:56:27Z"
+  },
+  "window": {
+    "from": "2026-11-10",
+    "to": "2026-12-01"
+  }
+}
