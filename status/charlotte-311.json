@@ -1,6 +1,6 @@
 {
-  "attemptedAt": "2026-12-02T11:50:49Z",
-  "date": "2026-12-02",
+  "attemptedAt": "2026-12-03T15:55:26Z",
+  "date": "2026-12-03",
   "id": "charlotte-311",
   "lastSuccessAt": "2026-11-24T23:03:21Z",
   "lastSuccessDate": "2026-11-24",
@@ -9,13 +9,13 @@
   "notes": [
     "the publisher does not support conditional requests for this layer, so the full window is downloaded each run"
   ],
-  "reason": "154% of records changed at once (limit 35%)",
+  "reason": "171% of records changed at once (limit 35%)",
   "recordCount": 9030,
-  "rejectedRecordCount": 12020,
+  "rejectedRecordCount": 12159,
   "result": "quarantined",
   "sourceUrl": "https://data.charlottenc.gov/datasets/service-requests-311",
   "title": "Charlotte 311 service requests",
   "windowDays": 14,
-  "windowFrom": "2026-11-18",
-  "windowTo": "2026-12-02"
+  "windowFrom": "2026-11-19",
+  "windowTo": "2026-12-03"
 }
