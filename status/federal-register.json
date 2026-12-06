@@ -1,31 +1,21 @@
 {
-  "attemptedAt": "2026-12-05T21:19:12Z",
-  "date": "2026-12-05",
-  "diffStats": {
-    "added": 102,
-    "changed": 0,
-    "expired": 118,
-    "fieldChanges": 0,
-    "recordsAfter": 1534,
-    "recordsBefore": 1550,
-    "removed": 0,
-    "unchanged": 1432
-  },
+  "attemptedAt": "2026-12-06T21:20:19Z",
+  "date": "2026-12-06",
   "etag": null,
   "id": "federal-register",
   "lastModified": null,
-  "lastSuccessAt": "2026-12-05T21:19:12Z",
-  "lastSuccessDate": "2026-12-05",
+  "lastSuccessAt": "2026-12-06T21:20:19Z",
+  "lastSuccessDate": "2026-12-06",
   "lastSuccessRecordCount": 1534,
   "lastSuccessSha256": "d6e63e1907d16d69abd4ce7010429ee2e0a55b5df147bc87c3de03738037f721",
   "notes": [],
   "pages": 2,
   "reason": null,
   "recordCount": 1534,
-  "result": "ok",
+  "result": "unchanged",
   "sourceUrl": "https://www.federalregister.gov/",
   "title": "Federal Register",
   "windowDays": 21,
-  "windowFrom": "2026-11-14",
-  "windowTo": "2026-12-05"
+  "windowFrom": "2026-11-15",
+  "windowTo": "2026-12-06"
 }
