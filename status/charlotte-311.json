@@ -1,21 +1,21 @@
 {
-  "attemptedAt": "2026-12-09T00:08:23Z",
-  "date": "2026-12-09",
+  "attemptedAt": "2026-12-10T04:15:11Z",
+  "date": "2026-12-10",
+  "etag": null,
   "id": "charlotte-311",
+  "lastModified": null,
   "lastSuccessAt": "2026-11-24T23:03:21Z",
   "lastSuccessDate": "2026-11-24",
   "lastSuccessRecordCount": 9030,
   "lastSuccessSha256": "9554bde999b9ae91eccb8373ff2bbefa3aff5470767ca0ebee73b747343bd1f0",
-  "notes": [
-    "the publisher does not support conditional requests for this layer, so the full window is downloaded each run"
-  ],
-  "reason": "175% of records changed at once (limit 35%)",
+  "notes": [],
+  "pages": null,
+  "reason": "ArcGIS error 400: Invalid or missing input parameters.",
   "recordCount": 9030,
-  "rejectedRecordCount": 12008,
-  "result": "quarantined",
+  "result": "error",
   "sourceUrl": "https://data.charlottenc.gov/datasets/service-requests-311",
   "title": "Charlotte 311 service requests",
   "windowDays": 14,
-  "windowFrom": "2026-11-25",
-  "windowTo": "2026-12-09"
+  "windowFrom": null,
+  "windowTo": null
 }
