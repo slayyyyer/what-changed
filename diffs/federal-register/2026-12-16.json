@@ -1,524 +1,1346 @@
 {
-  "added": [],
-  "changed": [
+  "added": [
     {
-      "changes": [
-        {
-          "from": "2026-11-18",
-          "name": "effectiveOn",
-          "to": "2027-01-11"
-        }
-      ],
       "fields": {
-        "action": "Temporary final rule; effective date extension.",
+        "action": "Notice.",
+        "agency": "Small Business Administration",
+        "agencyCount": "1",
+        "documentNumber": "2026-25532",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Presidential Declaration of a Major Disaster for the Confederated Tribes of the Colville Reservation",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25532/presidential-declaration-of-a-major-disaster-for-the-confederated-tribes-of-the-colville-reservation"
+      },
+      "key": "fr-2026-25532"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Small Business Administration",
+        "agencyCount": "1",
+        "documentNumber": "2026-25533",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the Confederated Tribes of the Colville Reservation",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25533/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-confederated-tribes"
+      },
+      "key": "fr-2026-25533"
+    },
+    {
+      "fields": {
+        "action": "Notice of fiscal year (FY) 2027 Annual Adjustment Factors (AAFs).",
+        "agency": "Housing and Urban Development Department",
+        "agencyCount": "1",
+        "documentNumber": "2026-25534",
+        "effectiveOn": "2026-12-16",
+        "pages": "4",
+        "publicationDate": "2026-12-16",
+        "title": "Section 8 Housing Assistance Payments Program-Annual Adjustment Factors, Fiscal Year 2027",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25534/section-8-housing-assistance-payments-program-annual-adjustment-factors-fiscal-year-2027"
+      },
+      "key": "fr-2026-25534"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Postal Service",
+        "agencyCount": "1",
+        "documentNumber": "2026-25536",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Product Change-Priority Mail and USPS Ground Advantage Negotiated Service Agreements",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25536/product-change-priority-mail-and-usps-ground-advantage-negotiated-service-agreements"
+      },
+      "key": "fr-2026-25536"
+    },
+    {
+      "fields": {
+        "action": "Notice of removal of a Company from the Section 1260H List of Chinese military companies operating in the United States.",
+        "agency": "Defense Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25537",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Removal of Designated Chinese Military Company",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25537/notice-of-removal-of-designated-chinese-military-company"
+      },
+      "key": "fr-2026-25537"
+    },
+    {
+      "fields": {
+        "action": "60-Day notice and request for comments.",
+        "agency": "Personnel Management Office",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25539",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Request: Annuitant's Report of Earned Income, RI 30-2, 3206-0034",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25539/agency-information-collection-request-annuitants-report-of-earned-income-ri-30-2-3206-0034"
+      },
+      "key": "fr-2026-25539"
+    },
+    {
+      "fields": {
+        "action": "60-Day notice.",
         "agency": "Homeland Security Department",
         "agencyCount": "2",
-        "documentNumber": "2026-25449",
-        "effectiveOn": "2027-01-11",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25540",
         "pages": "2",
-        "publicationDate": "2026-12-15",
-        "title": "Safety Zone; Mississippi River, New Orleans, LA",
-        "type": "Rule",
-        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25449/safety-zone-mississippi-river-new-orleans-la"
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Immigration Public Charge Bond",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25540/agency-information-collection-activities-revision-of-a-currently-approved-collection-immigration"
       },
-      "key": "fr-2026-25449"
+      "key": "fr-2026-25540"
+    },
+    {
+      "fields": {
+        "action": "60-Day notice and request for comments.",
+        "agency": "Personnel Management Office",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25541",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Request: 3206-0179, Disabled Dependent Questionnaire, RI 30-10",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25541/agency-information-collection-request-3206-0179-disabled-dependent-questionnaire-ri-30-10"
+      },
+      "key": "fr-2026-25541"
+    },
+    {
+      "fields": {
+        "action": "60-Day notice.",
+        "agency": "Homeland Security Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25542",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Request for Cancellation of Public Charge Bond",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25542/agency-information-collection-activities-revision-of-a-currently-approved-collection-request-for"
+      },
+      "key": "fr-2026-25542"
+    },
+    {
+      "fields": {
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25543",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the NYSE National Schedule of Fees and Rebates",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25543/self-regulatory-organizations-nyse-national-inc-notice-of-filing-and-immediate-effectiveness-of"
+      },
+      "key": "fr-2026-25543"
+    },
+    {
+      "fields": {
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25544",
+        "pages": "4",
+        "publicationDate": "2026-12-16",
+        "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE American Options Fee Schedule To Amend the Monthly American Trading Permit Fees",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25544/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of-a"
+      },
+      "key": "fr-2026-25544"
+    },
+    {
+      "fields": {
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25545",
+        "pages": "4",
+        "publicationDate": "2026-12-16",
+        "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of Proposed Change To Amend Rule 928.1NYP",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25545/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of"
+      },
+      "key": "fr-2026-25545"
+    },
+    {
+      "fields": {
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25546",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Equity 7, Section 118(a) and Section 118(j) To Conform the List of Dates Excluded From the Calculation of Consolidated Volume",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25546/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate"
+      },
+      "key": "fr-2026-25546"
+    },
+    {
+      "fields": {
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25547",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE Arca Options Fee Schedule To Decrease the Maximum Credit Applied to Professional Customer Executions",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25547/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-a"
+      },
+      "key": "fr-2026-25547"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Health and Human Services Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25548",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Medicare Program; Renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC)",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25548/medicare-program-renewal-of-the-medicare-evidence-development-and-coverage-advisory-committee-medcac"
+      },
+      "key": "fr-2026-25548"
+    },
+    {
+      "fields": {
+        "action": "Notice; withdrawal of 2009 NOI.",
+        "agency": "Agriculture Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25549",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Cibola National Forest, Mount Taylor Ranger District; NM La Jara Mesa Mine Project; Withdrawal",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25549/cibola-national-forest-mount-taylor-ranger-district-nm-la-jara-mesa-mine-project-withdrawal"
+      },
+      "key": "fr-2026-25549"
+    },
+    {
+      "fields": {
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25550",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 34b-1",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25550/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-34b-1"
+      },
+      "key": "fr-2026-25550"
+    },
+    {
+      "fields": {
+        "action": "Notice of Federal Advisory Committee meeting.",
+        "agency": "Defense Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25551",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Federal Advisory Committee Meeting-Science, Technology and Innovation Board",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25551/notice-of-federal-advisory-committee-meeting-science-technology-and-innovation-board"
+      },
+      "key": "fr-2026-25551"
+    },
+    {
+      "fields": {
+        "action": "Notice of request for public comments.",
+        "agency": "Commerce Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-06",
+        "documentNumber": "2026-25552",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+      },
+      "key": "fr-2026-25552"
+    },
+    {
+      "fields": {
+        "action": "Notice of re-establishment of the Aviation Rulemaking Advisory Committee (ARAC).",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25553",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Aviation Rulemaking Advisory Committee; Re-Establishment",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25553/aviation-rulemaking-advisory-committee-re-establishment"
+      },
+      "key": "fr-2026-25553"
+    },
+    {
+      "fields": {
+        "action": "Receipt of petition; request for comment.",
+        "agency": "Federal Trade Commission",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25554",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Petition for Rulemaking of Stephen N.B. Jones, Jr.",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25554/petition-for-rulemaking-of-stephen-nb-jones-jr"
+      },
+      "key": "fr-2026-25554"
+    },
+    {
+      "fields": {
+        "action": "Receipt of petition; request for comment.",
+        "agency": "Federal Trade Commission",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25555",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Petition for Rulemaking of the Association of Home Appliance Manufacturers",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25555/petition-for-rulemaking-of-the-association-of-home-appliance-manufacturers"
+      },
+      "key": "fr-2026-25555"
+    },
+    {
+      "fields": {
+        "action": "Receipt of petition; request for comment.",
+        "agency": "Federal Trade Commission",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25556",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Petition for Rulemaking of Joseph William Ramirez",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25556/petition-for-rulemaking-of-joseph-william-ramirez"
+      },
+      "key": "fr-2026-25556"
+    },
+    {
+      "fields": {
+        "action": "Notice of a modified system of records.",
+        "agency": "Defense Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25557",
+        "pages": "7",
+        "publicationDate": "2026-12-16",
+        "title": "Privacy Act of 1974; System of Records",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25557/privacy-act-of-1974-system-of-records"
+      },
+      "key": "fr-2026-25557"
+    },
+    {
+      "fields": {
+        "action": "Notice of determination.",
+        "agency": "Trade Representative, Office of United States",
+        "agencyCount": "1",
+        "documentNumber": "2026-25558",
+        "pages": "5",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico"
+      },
+      "key": "fr-2026-25558"
+    },
+    {
+      "fields": {
+        "agency": "Justice Department",
+        "agencyCount": "1",
+        "documentNumber": "2026-25559",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Lodging of Proposed Consent Decree Under the Clean Water Act",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25559/notice-of-lodging-of-proposed-consent-decree-under-the-clean-water-act"
+      },
+      "key": "fr-2026-25559"
+    },
+    {
+      "fields": {
+        "action": "Notification of enforcement of regulation.",
+        "agency": "Homeland Security Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25560",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Safety Zones; Annual Events in the Captain of the Port Eastern Great Lakes Zone",
+        "type": "Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25560/safety-zones-annual-events-in-the-captain-of-the-port-eastern-great-lakes-zone"
+      },
+      "key": "fr-2026-25560"
+    },
+    {
+      "fields": {
+        "action": "Final rule.",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25561",
+        "effectiveOn": "2027-02-18",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Amendment of Restricted Area R-5801 and Revocation of R-5803; Chambersburg, PA",
+        "type": "Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25561/amendment-of-restricted-area-r-5801-and-revocation-of-r-5803-chambersburg-pa"
+      },
+      "key": "fr-2026-25561"
+    },
+    {
+      "fields": {
+        "action": "Request for Information.",
+        "agency": "Treasury Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25562",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Request for Information Related to Recordkeeping for Tax Return and Operational Report Requirements",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25562/request-for-information-related-to-recordkeeping-for-tax-return-and-operational-report-requirements"
+      },
+      "key": "fr-2026-25562"
+    },
+    {
+      "fields": {
+        "action": "Notice of proposed rulemaking.",
+        "agency": "Treasury Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25563",
+        "pages": "7",
+        "publicationDate": "2026-12-16",
+        "title": "Proposed Establishment of the Pocket Peak Viticultural Area",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25563/proposed-establishment-of-the-pocket-peak-viticultural-area"
+      },
+      "key": "fr-2026-25563"
+    },
+    {
+      "fields": {
+        "action": "Notice of proposed rulemaking.",
+        "agency": "Homeland Security Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2026-12-31",
+        "documentNumber": "2026-25564",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25564/safety-zone-red-bull-wings-cup-world-final-miami-beach-miami-fl"
+      },
+      "key": "fr-2026-25564"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25565",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: Gichigamiin Indigenous Nations Museum, Evanston, IL",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25565/notice-of-intended-repatriation-gichigamiin-indigenous-nations-museum-evanston-il"
+      },
+      "key": "fr-2026-25565"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25566",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: University of Alabama Museums, Tuscaloosa, AL",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25566/notice-of-intended-repatriation-university-of-alabama-museums-tuscaloosa-al"
+      },
+      "key": "fr-2026-25566"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25567",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: University of California, Santa Barbara, Repository for Archaeological and Ethnographic Collections, Santa Barbara, CA",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25567/notice-of-inventory-completion-university-of-california-santa-barbara-repository-for-archaeological"
+      },
+      "key": "fr-2026-25567"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25568",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: Beale Air Force Base, Beale AFB, CA",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25568/notice-of-intended-repatriation-beale-air-force-base-beale-afb-ca"
+      },
+      "key": "fr-2026-25568"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25569",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: Research Laboratories of Archaeology, University of North Carolina at Chapel Hill, Chapel Hill, NC",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25569/notice-of-intended-repatriation-research-laboratories-of-archaeology-university-of-north-carolina-at"
+      },
+      "key": "fr-2026-25569"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25570",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: Research Laboratories of Archaeology, University of North Carolina at Chapel Hill, Chapel Hill, NC",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25570/notice-of-inventory-completion-research-laboratories-of-archaeology-university-of-north-carolina-at"
+      },
+      "key": "fr-2026-25570"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25571",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: University of Illinois Urbana-Champaign, Champaign, IL",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25571/notice-of-inventory-completion-university-of-illinois-urbana-champaign-champaign-il"
+      },
+      "key": "fr-2026-25571"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25572",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: American Museum of Natural History, New York, NY",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25572/notice-of-inventory-completion-american-museum-of-natural-history-new-york-ny"
+      },
+      "key": "fr-2026-25572"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25573",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: University of Tennessee, Office of Repatriation, Knoxville, TN",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25573/notice-of-inventory-completion-university-of-tennessee-office-of-repatriation-knoxville-tn"
+      },
+      "key": "fr-2026-25573"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25574",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: Michigan Department of Natural Resources, Lansing, MI",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25574/notice-of-inventory-completion-michigan-department-of-natural-resources-lansing-mi"
+      },
+      "key": "fr-2026-25574"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25575",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: Grand Rapids Public Museum, Grand Rapids, MI",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25575/notice-of-inventory-completion-grand-rapids-public-museum-grand-rapids-mi"
+      },
+      "key": "fr-2026-25575"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25576",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: University of California, Berkeley, Berkeley, CA",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25576/notice-of-intended-repatriation-university-of-california-berkeley-berkeley-ca"
+      },
+      "key": "fr-2026-25576"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25577",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: Yale Peabody Museum, Yale University, New Haven, CT",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25577/notice-of-inventory-completion-yale-peabody-museum-yale-university-new-haven-ct"
+      },
+      "key": "fr-2026-25577"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25578",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: Yale Peabody Museum, Yale University, New Haven, CT",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25578/notice-of-intended-repatriation-yale-peabody-museum-yale-university-new-haven-ct"
+      },
+      "key": "fr-2026-25578"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25579",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Inventory Completion: Peabody Museum of Archaeology and Ethnology, Harvard University, Cambridge, MA",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25579/notice-of-inventory-completion-peabody-museum-of-archaeology-and-ethnology-harvard-university"
+      },
+      "key": "fr-2026-25579"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25580",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: Buffalo Bill Center of the West, Cody, WY",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25580/notice-of-intended-repatriation-buffalo-bill-center-of-the-west-cody-wy"
+      },
+      "key": "fr-2026-25580"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25581",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intended Repatriation: Historic Indian Agency House Association, Inc., Portage, WI",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25581/notice-of-intended-repatriation-historic-indian-agency-house-association-inc-portage-wi"
+      },
+      "key": "fr-2026-25581"
+    },
+    {
+      "fields": {
+        "action": "30-Day notice.",
+        "agency": "Homeland Security Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25582",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Petition for Alien Relative",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25582/agency-information-collection-activities-revision-of-a-currently-approved-collection-petition-for"
+      },
+      "key": "fr-2026-25582"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Education Department",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25583",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Comment Request; Gaining Early Awareness and Readiness for Undergraduate Programs (GEAR UP) Financial Status and Program Performance Final Report",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25583/agency-information-collection-activities-comment-request-gaining-early-awareness-and-readiness-for"
+      },
+      "key": "fr-2026-25583"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "International Trade Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25584",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Certain Bicycle Trainers and Components Thereof; Notice of a Commission Determination Not To Review an Initial Determination Granting Complainant's Unopposed Motion To Terminate the Investigation Based on Withdrawal of the Complaint; Termination of the Investigation",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25584/certain-bicycle-trainers-and-components-thereof-notice-of-a-commission-determination-not-to-review"
+      },
+      "key": "fr-2026-25584"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Postal Regulatory Commission",
+        "agencyCount": "1",
+        "commentsCloseOn": "2026-12-21",
+        "documentNumber": "2026-25585",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "New Postal Products",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25585/new-postal-products"
+      },
+      "key": "fr-2026-25585"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Education Department",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25586",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Comment Request; Annual Performance Report for Gaining Early Awareness and Readiness for Undergraduate Programs (GEAR UP) Program",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25586/agency-information-collection-activities-comment-request-annual-performance-report-for-gaining-early"
+      },
+      "key": "fr-2026-25586"
+    },
+    {
+      "fields": {
+        "action": "Final rule.",
+        "agency": "Homeland Security Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25587",
+        "effectiveOn": "2026-12-30",
+        "pages": "5",
+        "publicationDate": "2026-12-16",
+        "title": "Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone",
+        "type": "Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25587/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the"
+      },
+      "key": "fr-2026-25587"
+    },
+    {
+      "fields": {
+        "action": "Notice of availability.",
+        "agency": "Health and Human Services Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25589",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators; Guidance for Industry and Food and Drug Administration Staff; Availability",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved"
+      },
+      "key": "fr-2026-25589"
+    },
+    {
+      "fields": {
+        "action": "Notice of applications for exemption; request for comments.",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25590",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25590/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders"
+      },
+      "key": "fr-2026-25590"
+    },
+    {
+      "fields": {
+        "action": "Notice of applications for exemption; request for comments.",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25591",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25591/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders"
+      },
+      "key": "fr-2026-25591"
+    },
+    {
+      "fields": {
+        "action": "Notice of renewal of exemptions; request for comments.",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25592",
+        "pages": "4",
+        "publicationDate": "2026-12-16",
+        "title": "Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25592/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders"
+      },
+      "key": "fr-2026-25592"
+    },
+    {
+      "fields": {
+        "action": "30-Day notice.",
+        "agency": "Justice Department",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25594",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Reinstatement of Previously Approved Collection; Electronic Submission Form for Requests for Corrective Action, Whistleblower Protection for Federal Bureau of Investigation Employees",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25594/agency-information-collection-activities-proposed-ecollection-ecomments-requested-reinstatement-of"
+      },
+      "key": "fr-2026-25594"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Education Department",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25595",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Comment Request; Direct Loan, FFEL, Perkins and TEACH Grant Total and Permanent Disability Discharge Application and Related Forms",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25595/agency-information-collection-activities-comment-request-direct-loan-ffel-perkins-and-teach-grant"
+      },
+      "key": "fr-2026-25595"
+    },
+    {
+      "fields": {
+        "action": "Notice of information collection; request for comment.",
+        "agency": "Interior Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25596",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Sea Lamprey Control Program",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25596/agency-information-collection-activities-sea-lamprey-control-program"
+      },
+      "key": "fr-2026-25596"
+    },
+    {
+      "fields": {
+        "action": "Notice of federal advisory committee meeting.",
+        "agency": "National Archives and Records Administration",
+        "agencyCount": "1",
+        "documentNumber": "2026-25597",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "State, Local, Tribal, and Private Sector Policy Advisory Committee (SLTPS-PAC); Meeting",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25597/state-local-tribal-and-private-sector-policy-advisory-committee-sltps-pac-meeting"
+      },
+      "key": "fr-2026-25597"
+    },
+    {
+      "fields": {
+        "action": "Notice of availability.",
+        "agency": "Health and Human Services Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25598",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements; Draft Guidance for Industry; Availability",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft"
+      },
+      "key": "fr-2026-25598"
+    },
+    {
+      "fields": {
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25599",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Order Approving Public Company Accounting Oversight Board Budget and Annual Accounting Support Fee for Fiscal Year 2027",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25599/order-approving-public-company-accounting-oversight-board-budget-and-annual-accounting-support-fee"
+      },
+      "key": "fr-2026-25599"
+    },
+    {
+      "fields": {
+        "agency": "Energy Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25600",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Lewis Ridge Pumped Storage, LLC; Notice of Revised Procedural Schedule for Environmental Impact Statement for the Proposed Project License",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25600/lewis-ridge-pumped-storage-llc-notice-of-revised-procedural-schedule-for-environmental-impact"
+      },
+      "key": "fr-2026-25600"
+    },
+    {
+      "fields": {
+        "agency": "Energy Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25601",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Essex Company, LLC; Notice of Application Tendered for Filing With the Commission and Establishing Procedural Schedule for Licensing and Deadline for Submission of Final Amendments",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25601/essex-company-llc-notice-of-application-tendered-for-filing-with-the-commission-and-establishing"
+      },
+      "key": "fr-2026-25601"
+    },
+    {
+      "fields": {
+        "agency": "Energy Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25602",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Enable Gas Transmission, LLC; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25602/enable-gas-transmission-llc-notice-of-request-under-blanket-authorization-and-establishing"
+      },
+      "key": "fr-2026-25602"
+    },
+    {
+      "fields": {
+        "agency": "Energy Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25603",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Combined Notice of Filings #1",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25603/combined-notice-of-filings-1"
+      },
+      "key": "fr-2026-25603"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Environmental Protection Agency",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25604",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Science Advisory Committee on Chemicals (SACC); Request for Nominations of Experts for 2027 Membership and Ad Hoc Peer Review",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25604/science-advisory-committee-on-chemicals-sacc-request-for-nominations-of-experts-for-2027-membership"
+      },
+      "key": "fr-2026-25604"
+    },
+    {
+      "fields": {
+        "agency": "Federal Communications Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25605",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Sunshine Act Meetings; Open Commission Meeting Thursday, December 17, 2026",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25605/sunshine-act-meetings-open-commission-meeting-thursday-december-17-2026"
+      },
+      "key": "fr-2026-25605"
+    },
+    {
+      "fields": {
+        "action": "Proposed rule.",
+        "agency": "Securities and Exchange Commission",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25606",
+        "pages": "73",
+        "publicationDate": "2026-12-16",
+        "title": "Reporting of Securities Loans",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans"
+      },
+      "key": "fr-2026-25606"
+    },
+    {
+      "fields": {
+        "action": "Notice of intent.",
+        "agency": "Defense Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25607",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Intent To Grant a Joint Ownership Agreement With An Exclusive Patent License",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25607/notice-of-intent-to-grant-a-joint-ownership-agreement-with-an-exclusive-patent-license"
+      },
+      "key": "fr-2026-25607"
+    },
+    {
+      "fields": {
+        "action": "Notice of renewal of exemptions; request for comments.",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25609",
+        "pages": "4",
+        "publicationDate": "2026-12-16",
+        "title": "Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25609/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders"
+      },
+      "key": "fr-2026-25609"
+    },
+    {
+      "fields": {
+        "agency": "Federal Reserve System",
+        "agencyCount": "1",
+        "documentNumber": "2026-25610",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25610/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies"
+      },
+      "key": "fr-2026-25610"
+    },
+    {
+      "fields": {
+        "agency": "Federal Reserve System",
+        "agencyCount": "1",
+        "documentNumber": "2026-25612",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25612/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company"
+      },
+      "key": "fr-2026-25612"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Health and Human Services Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25613",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities: Submission for OMB Review; Comment Request",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25613/agency-information-collection-activities-submission-for-omb-review-comment-request"
+      },
+      "key": "fr-2026-25613"
+    },
+    {
+      "fields": {
+        "action": "Notice of public meeting.",
+        "agency": "Civil Rights Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25614",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Public Meeting of the Wisconsin Advisory Committee to the U.S. Commission on Civil Rights",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25614/notice-of-public-meeting-of-the-wisconsin-advisory-committee-to-the-us-commission-on-civil-rights"
+      },
+      "key": "fr-2026-25614"
+    },
+    {
+      "fields": {
+        "action": "Announcement of Virtual Business/Briefing Meetings.",
+        "agency": "Civil Rights Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25615",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Public Meeting of the Oklahoma Advisory Committee",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25615/notice-of-public-meeting-of-the-oklahoma-advisory-committee"
+      },
+      "key": "fr-2026-25615"
+    },
+    {
+      "fields": {
+        "action": "Notice of request for comments.",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25616",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activity Under OMB Review: 49 U.S.C. 5307 Urbanized Area Formula Program",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25616/agency-information-collection-activity-under-omb-review-49-usc-5307-urbanized-area-formula-program"
+      },
+      "key": "fr-2026-25616"
+    },
+    {
+      "fields": {
+        "action": "Announcement of Meetings.",
+        "agency": "Civil Rights Commission",
+        "agencyCount": "1",
+        "documentNumber": "2026-25617",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights"
+      },
+      "key": "fr-2026-25617"
+    },
+    {
+      "fields": {
+        "action": "Notice of request for comments.",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25618",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activity Under OMB Review: 49 U.S.C. 5317 New Freedom Program",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25618/agency-information-collection-activity-under-omb-review-49-usc-5317-new-freedom-program"
+      },
+      "key": "fr-2026-25618"
+    },
+    {
+      "fields": {
+        "action": "Modification of NPDES general permit.",
+        "agency": "Environmental Protection Agency",
+        "agencyCount": "1",
+        "documentNumber": "2026-25619",
+        "effectiveOn": "2027-02-01",
+        "pages": "1",
+        "publicationDate": "2026-12-16",
+        "title": "Modification of NPDES General Permit for Federal Aquaculture Facilities and Aquaculture Facilities Located in Indian Country in Washington (WAG130000)",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25619/modification-of-npdes-general-permit-for-federal-aquaculture-facilities-and-aquaculture-facilities"
+      },
+      "key": "fr-2026-25619"
+    },
+    {
+      "fields": {
+        "action": "Notice of information collection; request for comment.",
+        "agency": "Treasury Department",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25620",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; TrumpIRA.gov Provider Data Collection",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25620/agency-information-collection-activities-proposed-collection-comment-request-trumpiragov-provider"
+      },
+      "key": "fr-2026-25620"
+    },
+    {
+      "fields": {
+        "agency": "Commerce Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25621",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Certain Aluminum Foil From the Sultanate of Oman: Preliminary Results of Countervailing Duty Administrative Review; 2024",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25621/certain-aluminum-foil-from-the-sultanate-of-oman-preliminary-results-of-countervailing-duty"
+      },
+      "key": "fr-2026-25621"
+    },
+    {
+      "fields": {
+        "agency": "Commerce Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25622",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Passenger Vehicle and Light Truck Tires From the Socialist Republic of Vietnam: Final Results of the Countervailing Duty Administrative Review; 2024",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25622/passenger-vehicle-and-light-truck-tires-from-the-socialist-republic-of-vietnam-final-results-of-the"
+      },
+      "key": "fr-2026-25622"
+    },
+    {
+      "fields": {
+        "agency": "Commerce Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25623",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Certain Softwood Lumber Products From Canada: Notice of Panel Decision Not in Harmony With Final Affirmative Antidumping Duty Determination Decision; Notice of Amended Final Determination; Notice of Amended Order",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25623/certain-softwood-lumber-products-from-canada-notice-of-panel-decision-not-in-harmony-with-final"
+      },
+      "key": "fr-2026-25623"
+    },
+    {
+      "fields": {
+        "agency": "Commerce Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25624",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Strontium Chromate From Austria: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25624/strontium-chromate-from-austria-preliminary-results-of-antidumping-duty-administrative-review"
+      },
+      "key": "fr-2026-25624"
+    },
+    {
+      "fields": {
+        "action": "Proposed rule.",
+        "agency": "Environmental Protection Agency",
+        "agencyCount": "1",
+        "commentsCloseOn": "2027-01-15",
+        "documentNumber": "2026-25625",
+        "pages": "9",
+        "publicationDate": "2026-12-16",
+        "title": "Air Plan Approval; Kentucky; 2008 8-Hour Ozone NAAQS Second Maintenance Plan for the Kentucky Portion of the Cincinnati-Hamilton Area",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25625/air-plan-approval-kentucky-2008-8-hour-ozone-naaqs-second-maintenance-plan-for-the-kentucky-portion"
+      },
+      "key": "fr-2026-25625"
+    },
+    {
+      "fields": {
+        "action": "Notice.",
+        "agency": "Health and Human Services Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-02-16",
+        "documentNumber": "2026-25627",
+        "pages": "2",
+        "publicationDate": "2026-12-16",
+        "title": "Agency Information Collection Activities: Proposed Collection; Comment Request",
+        "type": "Notice",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25627/agency-information-collection-activities-proposed-collection-comment-request"
+      },
+      "key": "fr-2026-25627"
+    },
+    {
+      "fields": {
+        "action": "Final rule.",
+        "agency": "Homeland Security Department",
+        "agencyCount": "2",
+        "documentNumber": "2026-25631",
+        "effectiveOn": "2026-12-16",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Lake America Technical Amendment",
+        "type": "Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment"
+      },
+      "key": "fr-2026-25631"
+    },
+    {
+      "fields": {
+        "action": "Notice of proposed rulemaking (NPRM).",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-02-01",
+        "documentNumber": "2026-25639",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Airworthiness Directives; Airbus Helicopters",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25639/airworthiness-directives-airbus-helicopters"
+      },
+      "key": "fr-2026-25639"
+    },
+    {
+      "fields": {
+        "action": "Notice of proposed rulemaking (NPRM).",
+        "agency": "Transportation Department",
+        "agencyCount": "2",
+        "commentsCloseOn": "2027-02-01",
+        "documentNumber": "2026-25640",
+        "pages": "4",
+        "publicationDate": "2026-12-16",
+        "title": "Airworthiness Directives; Airbus Helicopters",
+        "type": "Proposed Rule",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25640/airworthiness-directives-airbus-helicopters"
+      },
+      "key": "fr-2026-25640"
+    },
+    {
+      "fields": {
+        "agency": "Executive Office of the President",
+        "agencyCount": "1",
+        "documentNumber": "2026-25680",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Establishing the National Compact To Defeat Violent Crime",
+        "type": "Presidential Document",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime"
+      },
+      "key": "fr-2026-25680"
+    },
+    {
+      "fields": {
+        "agency": "Executive Office of the President",
+        "agencyCount": "1",
+        "documentNumber": "2026-25681",
+        "pages": "3",
+        "publicationDate": "2026-12-16",
+        "title": "Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+        "type": "Presidential Document",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas"
+      },
+      "key": "fr-2026-25681"
     }
   ],
+  "changed": [],
   "date": "2026-12-16",
-  "expired": [
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23820"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23821"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23822"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23823"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23825"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23826"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23827"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23828"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23829"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23831"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23832"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23833"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23834"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23835"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23839"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23840"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23841"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23842"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23843"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23844"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23845"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23846"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23847"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23848"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23849"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23850"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23851"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23853"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23854"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23855"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23856"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23857"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23858"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23859"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23860"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23861"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23862"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23863"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23864"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23865"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23866"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23867"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23868"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23869"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23870"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23871"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23872"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23873"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23874"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23875"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23877"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23878"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23879"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23880"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23881"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23882"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23883"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23884"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23885"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23886"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23887"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23888"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23889"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23890"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23891"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23892"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23893"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23894"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23895"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23896"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23897"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23898"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23899"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23900"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23901"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23902"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23903"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23904"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23905"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23906"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23907"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23908"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23909"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23910"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23911"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23912"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23913"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23914"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23915"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23916"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23917"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23918"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23919"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23920"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23921"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23922"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23923"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23924"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23925"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23926"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23927"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23930"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23931"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23932"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23933"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23934"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23935"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23936"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23937"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23938"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23939"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23940"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23941"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23942"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23943"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23944"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23945"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23946"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23947"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23948"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23951"
-    },
-    {
-      "eventDate": "2026-11-24",
-      "key": "fr-2026-23953"
-    }
-  ],
+  "expired": [],
   "from": {
-    "recordCount": 1627,
-    "sha256": "547eae87abd983fa445841db2e950583588c8bc26603ac5add5182081eaa2cc8",
-    "takenAt": "2026-12-15T10:51:44Z"
+    "recordCount": 1505,
+    "sha256": "1622be757595674c48e07d4dfef1d7bb27471e9771fc50faf936899e9b5c158f",
+    "takenAt": "2026-12-16T06:37:29Z"
   },
   "ignoredFields": [
     "url"
@@ -526,19 +1348,19 @@
   "removed": [],
   "source": "federal-register",
   "stats": {
-    "added": 0,
-    "changed": 1,
-    "expired": 122,
-    "fieldChanges": 1,
-    "recordsAfter": 1505,
-    "recordsBefore": 1627,
+    "added": 94,
+    "changed": 0,
+    "expired": 0,
+    "fieldChanges": 0,
+    "recordsAfter": 1599,
+    "recordsBefore": 1505,
     "removed": 0,
-    "unchanged": 1504
+    "unchanged": 1505
   },
   "to": {
-    "recordCount": 1505,
-    "sha256": "1622be757595674c48e07d4dfef1d7bb27471e9771fc50faf936899e9b5c158f",
-    "takenAt": "2026-12-16T06:37:29Z"
+    "recordCount": 1599,
+    "sha256": "d18b95d874087cedb1ad26eda7cdad88b7d2bded76d2c7083d54be91b9ffe94e",
+    "takenAt": "2026-12-16T21:47:07Z"
   },
   "window": {
     "from": "2026-11-25",
