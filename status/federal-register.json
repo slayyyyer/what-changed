@@ -1,11 +1,11 @@
 {
-  "attemptedAt": "2026-12-27T18:29:41Z",
-  "date": "2026-12-27",
+  "attemptedAt": "2026-12-28T23:24:26Z",
+  "date": "2026-12-28",
   "etag": null,
   "id": "federal-register",
   "lastModified": null,
-  "lastSuccessAt": "2026-12-27T18:29:41Z",
-  "lastSuccessDate": "2026-12-27",
+  "lastSuccessAt": "2026-12-28T23:24:26Z",
+  "lastSuccessDate": "2026-12-28",
   "lastSuccessRecordCount": 1629,
   "lastSuccessSha256": "08cc7d7edb81212e68968e24ece90fb7db26321d1b8ba6d2bc411deafa4d38b7",
   "notes": [],
@@ -16,6 +16,6 @@
   "sourceUrl": "https://www.federalregister.gov/",
   "title": "Federal Register",
   "windowDays": 21,
-  "windowFrom": "2026-12-06",
-  "windowTo": "2026-12-27"
+  "windowFrom": "2026-12-07",
+  "windowTo": "2026-12-28"
 }
